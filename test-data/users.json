@@ -1,10 +1,12 @@
 [
-{
-"EmailAddress":"pradnyag1318@gmail.com",
-"Password":"Test@123"
-},
-{
-"EmailAddress":"invalid@gmail.com",
-"Password":"invalid@123"
-}
+  {
+    "scenario": "validLogin",
+    "emailEnv": "TEST_USER_EMAIL",
+    "passwordEnv": "TEST_USER_PASSWORD"
+  },
+  {
+    "scenario": "invalidLogin",
+    "email": "invalid@example.com",
+    "password": "dummy-invalid-password"
+  }
 ]
