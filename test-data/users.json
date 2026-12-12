@@ -1,0 +1,10 @@
+[
+{
+"EmailAddress":"pradnyag1318@gmail.com",
+"Password":"Test@123"
+},
+{
+"EmailAddress":"invalid@gmail.com",
+"Password":"invalid@123"
+}
+]

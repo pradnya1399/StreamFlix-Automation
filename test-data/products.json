@@ -1,0 +1,38 @@
+[
+ {
+"ProductName":"Blue Top",
+"Price": 500,
+"Quantity":1
+ },
+
+{
+"ProductName":"Tshirt",
+"Price": 400,
+"Quantity":1
+},
+
+{
+"ProductName":"Sleeveless Dress",
+"Price": 1000,
+"Quantity":1
+},
+
+{
+"ProductName":"Stylish Dress",
+"Price": 1500,
+"Quantity":1
+},
+
+{
+"ProductName":"Winter Top",
+"Price": 600,
+"Quantity":1
+},
+
+{
+"ProductName":"Summer White Top",
+"Price": 400,
+"Quantity":1
+}
+
+]
