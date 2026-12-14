@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Java
+target/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Automation reports
+reports/
+screenshots/
+test-results/
+test-output/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
