@@ -14,7 +14,8 @@ class HomePage:
         self.contact_us_link = self.page.get_by_role("link", name="Contact us")
 
     def click_products(self):
-        self.product_link.click()
+         self.product_link.click()
+
 
     def click_cart(self):
         self.cart_link.click()
